@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "elytrastabilizer",
+  "version": "${version}",
+  "name": "Elytra Stabilizer",
+  "description": "Stabilizes elytra flight, avoids terrain, and renders a flight path preview. Free-look compatible.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.elytrastabilizer.ElytraStabilizerMod"]
+  },
+  "mixins": ["elytrastabilizer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.10"
+  }
+}
